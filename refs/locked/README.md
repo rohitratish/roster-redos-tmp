@@ -13,3 +13,8 @@ For Vy'rrakh, use your own reworks-v1 `char-vhorr-unheard-a`.
 | locked-lyra.png | Lyra (Concord) |
 | locked-neriss.png | Neriss (Aurelai) |
 | locked-pip.png | Pip (pirate) |
+
+## Added 29 Nov (round 04 and 05)
+More locked portraits, one per woman: sera, renata, mara, nyx, briony, calla, ithriel, velisse, sereth, elunaise, ondrae, ryxa, zuhra, saffi, dessa, seln, corvaine, hathra, kestrel, jinx (her new design), mercy, ravenna.
+- `../stewards/`: aerion.png and torvash.png are final; jonah-pick-figma-b.png is the chosen face for the new Jonah (jonah-old.png is the old portrait, for reference only).
+- `../extra/`: corvaine-young-face.png (her approved younger face; use it for her looks), jinx-approved-formal.png.
