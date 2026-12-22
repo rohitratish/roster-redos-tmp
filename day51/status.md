@@ -152,4 +152,31 @@ selfie-moth-d47-1-i1 · done · t1 · feathery moth plumes mirror · 1970KB
 selfie-moth-d47-2-i1 · done · t1 · feathery plumes work · 2710KB
 selfie-moth-d47-3-i1 · done · t1 · feathery plumes lounge · 2013KB
 selfie-moth-d47-4-i1 · done · t1 · feathery plumes pretty · 2475KB
-# STOPPED after 51h (selfie redos 24-46). Next: 51i.
+# 51i selfie redos 47-69
+selfie-moth-d47-6-i1 · done · t1 · feathery moth plumes reading · 1400KB
+selfie-moth-d47-8-i1 · done · t1 · feathery moth plumes lantern · 2342KB
+selfie-nadira-quire-d47-1-i1 · done · t1 · mirror plain handset gold marks · 1915KB
+selfie-naithera-d47-2-i1 · done · t1 · work plain tool no crest · 2486KB
+selfie-neriss-d47-1-i1 · done · t1 · mirror gold eyes half-mask · 2333KB
+selfie-neriss-d47-2-i1 · done · t1 · work gold eyes half-mask · 2392KB
+selfie-neriss-d47-3-i1 · done · t1 · lounge gold eyes half-mask · 2058KB
+selfie-neriss-d47-4-i1 · done · t1 · pretty gold eyes half-mask · 2778KB
+selfie-noor-d47-1-i1-try1 · kept · t1 · 2310KB
+selfie-noor-d47-1-i1 · done · t2 · mirror left shard circlet olive · 2503KB
+selfie-noor-d47-2-i1 · done · t1 · work left shard circlet · 2976KB
+selfie-noor-d47-3-i1 · done · t1 · lounge left shard circlet · 2349KB
+selfie-noor-d47-5-i1 · done · t1 · snack left shard circlet · 2785KB
+selfie-noor-d47-8-i1 · done · t1 · lantern olive left shard · 2436KB
+selfie-nyx-arden-d47-2-i1-try1 · kept · t1 · 1878KB
+selfie-nyx-arden-d47-2-i1 · done · t2 · work plain scanner no lettering · 1992KB
+selfie-odine-ninefold-d47-8-i1 · done · t1 · lantern F-TAME cotton pyjamas · 2228KB
+selfie-pallas-d47-2-i1-try1 · kept · t1 · 2316KB
+selfie-pallas-d47-2-i1 · done · t2 · work plain no badges · 2414KB
+selfie-pip-saltgrave-d47-1-i1 · done · t1 · mirror grey-blue human ears · 2483KB
+selfie-pip-saltgrave-d47-2-i1 · done · t1 · work grey-blue no X patch · 2760KB
+selfie-pip-saltgrave-d47-3-i1 · done · t1 · lounge grey-blue · 2837KB
+selfie-pip-saltgrave-d47-4-i1 · done · t1 · pretty grey-blue · 2462KB
+selfie-pip-saltgrave-d47-5-i1 · done · t1 · snack grey-blue human ears · 3059KB
+selfie-pip-saltgrave-d47-6-i1 · done · t1 · reading grey-blue · 2980KB
+selfie-pip-saltgrave-d47-8-i1 · done · t1 · lantern grey-blue · 2831KB
+# STOPPED after 51i complete. Next: 51j.
