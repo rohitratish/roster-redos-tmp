@@ -43,3 +43,13 @@ cg-qwen-trouth-hand-contract-try1 · kept · t1 · lettering on contract · 2046
 cg-qwen-trouth-hand-contract · done · t2 · torn abstract pages · 2080KB
 cg-qwen-trouth-kiss · done · t1 · 2582KB
 cg-story-concord-sera-refuses-qwen · done · t1 · 2158KB
+cg-renata-hale-close-v2 · done · t1 · 1869KB
+cg-renata-hale-test-of-steel · done · t1 · 2717KB
+cg-renata-hale-date-review · done · t1 · 2088KB
+cg-renata-hale-hand-gallery · done · t1 · 2299KB
+cg-renata-hale-kiss · done · t1 · 2051KB
+cg-calla-wren-mildad · done · t1 · 2810KB
+cg-calla-wren-crash-landing · done · t1 · 2644KB
+cg-calla-wren-date-jet-ride · done · t1 · 2770KB
+cg-calla-wren-hand-landing · done · t1 · 2307KB
+cg-calla-wren-kiss-ground · done · t1 · 1957KB
