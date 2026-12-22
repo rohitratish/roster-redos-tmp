@@ -208,4 +208,34 @@ selfie-zarya-vell-d47-1-i1 · done · t1 · mirror right jade chitin · 2505KB
 selfie-zarya-vell-d47-4-i1-try1 · kept · t1 · 2788KB
 selfie-zarya-vell-d47-4-i1 · done · t1 · pretty jade chitin one arm · 2788KB
 selfie-zarya-vell-d47-4-i1-try2 · kept · t2 · lost chitin · 2672KB
-# STOPPED after 51j complete. Next: 51k.
+
+# 51k selfie redos 93-115
+selfie-zarya-vell-d47-8-i1 · done · t1 · lantern right-arm jade chitin only · 2678KB
+selfie-zuhra-benn-d47-1-i1 · done · t1 · mirror thin plain handset · 2189KB
+selfie-amaru-delan-d48-3-i1 · done · t1 · F-MUG human ears · 2567KB
+selfie-briony-kade-d48-1-i1-try1 · kept · t1 · lettering on model · 2466KB
+selfie-briony-kade-d48-1-i1 · done · t2 · plain model blank tags · 2590KB
+selfie-calla-wren-d48-3-i1-try1 · kept · t1 · mug lettering · 2377KB
+selfie-calla-wren-d48-3-i1 · done · t2 · plain mug · 2492KB
+selfie-elunaise-d48-3-i1 · done · t1 · F-MUG blue eyes · 2539KB
+selfie-emi-hoshino-d48-1-i1 · done · t1 · F-PLAIN no sleeve patch · 2411KB
+selfie-imogen-vance-d48-1-i1 · done · t1 · F-ARMS ukulele no veins · 2254KB
+selfie-imogen-vance-d48-3-i1 · done · t1 · F-MUG no veins · 2426KB
+selfie-kaelith-d48-3-i1 · done · t1 · F-MUG veins on skin · 3011KB
+selfie-kaelith-d48-4-i1 · done · t1 · silly veins on skin only · 3192KB
+selfie-maelis-d48-1-i1 · done · t1 · F-ARMS lantern hobby · 2139KB
+selfie-mara-ilsen-d48-3-i1-try1 · kept · t1 · mug lettering · 2520KB
+selfie-mara-ilsen-d48-3-i1 · done · t2 · plain mug · 2645KB
+selfie-neriss-d48-3-i1 · done · t1 · F-MUG gold eyes mask · 2461KB
+selfie-ossa-d48-3-i1 · done · t1 · F-MUG red veins skin only · 2895KB
+selfie-philippa-crane-d48-3-i1 · done · t1 · F-MUG · 2535KB
+selfie-renata-hale-d48-3-i1 · done · t1 · F-MUG crystal earrings · 2335KB
+selfie-ryxa-d48-3-i1 · done · t1 · F-MUG · 2765KB
+selfie-saffi-orrin-d48-1-i1 · done · t1 · hobby human ears · 2656KB
+selfie-saffi-orrin-d48-3-i1-try1 · kept · t1 · elf ear · 2555KB
+selfie-saffi-orrin-d48-3-i1-try2 · kept · t2 · still pointed · 2734KB
+selfie-saffi-orrin-d48-3-i1 · done · t3 · human ears · 2826KB
+selfie-sylvaine-d48-3-i1 · done · t1 · F-MUG · 2374KB
+selfie-thalwen-d48-3-i1 · done · t1 · F-MUG modest cardigan · 2074KB
+selfie-thriss-d48-3-i1 · done · t1 · F-MUG · 2419KB
+# 51k complete. Next: 51l.
