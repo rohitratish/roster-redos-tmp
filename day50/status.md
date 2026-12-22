@@ -53,3 +53,15 @@ cg-calla-wren-crash-landing · done · t1 · 2644KB
 cg-calla-wren-date-jet-ride · done · t1 · 2770KB
 cg-calla-wren-hand-landing · done · t1 · 2307KB
 cg-calla-wren-kiss-ground · done · t1 · 1957KB
+cg-pallas-anchor-seat-v2 · done · t1 · 2657KB
+cg-pallas-data-core · done · t1 · 2534KB
+cg-pallas-case-board-try1 · kept · t1 · THINKS lettering on bag · 2597KB
+cg-pallas-case-board · done · t2 · blank bag · 2424KB
+cg-pallas-date-vault · done · t1 · 2513KB
+cg-pallas-hand-moria · done · t1 · 2450KB
+cg-pallas-kiss · done · t1 · 2442KB
+cg-nyx-arden-the-secret · done · t1 · 1746KB
+cg-nyx-arden-date-window · done · t1 · 1646KB
+cg-nyx-arden-hand-archive · done · t1 · 1365KB
+cg-nyx-arden-kiss · done · t1 · 2083KB
+cg-story-concord-sera-saves-nyx · done · t1 · 3103KB
