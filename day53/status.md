@@ -136,9 +136,3 @@ extra-moth-d53-1 · done · try1 · museum heist corset lasers tiara; plumes sti
 extra-moth-d53-2 · done · try1 · street lamp snow ivory dress; plumes rabbit-like from ref
 extra-vexa-d53-1 · done · try1 · zero-g bar violet dress floating drink
 extra-vexa-d53-2 · done · try1 · thunderstorm window black lace slip heart fog
-
-## DAY53 COMPLETE
-Required: 134 · Delivered PNG files: 126 (incl. try files) · Blocked (no PNG, refusal stands): 11
-Blocked list: cg-briony-kade-kiss-lane-v2 · cg-philippa-crane-kiss-v2 · cg-qwen-trouth-hand-contract-v2 · extra-briony-kade-d53-1 · extra-briony-kade-d53-2 · extra-nyx-arden-d53-2 · extra-sereth-d53-2 · extra-ithriel-d53-2 · extra-orvanne-d53-1 · extra-ryxa-d53-2 · extra-asphae-d53-1
-Also blocked after redo (try1 flawed kept): extra-qwen-d53-2
-Parts 53a–53h finished 2026-12-22. One-try policy observed; second tries only for anatomy/face/content as noted.
