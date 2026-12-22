@@ -179,4 +179,33 @@ selfie-pip-saltgrave-d47-4-i1 · done · t1 · pretty grey-blue · 2462KB
 selfie-pip-saltgrave-d47-5-i1 · done · t1 · snack grey-blue human ears · 3059KB
 selfie-pip-saltgrave-d47-6-i1 · done · t1 · reading grey-blue · 2980KB
 selfie-pip-saltgrave-d47-8-i1 · done · t1 · lantern grey-blue · 2831KB
-# STOPPED after 51i complete. Next: 51j.
+# 51j selfie redos 70-92
+selfie-qwen-d47-1-i1-try1 · kept · t1 · 1847KB
+selfie-qwen-d47-1-i1 · done · t2 · mirror thin flat handset · 1962KB
+selfie-ravenna-saltgrave-d47-1-i1 · done · t1 · mirror thin handset human ears · 2246KB
+selfie-ravenna-saltgrave-d47-6-i1 · done · t1 · reading human ears · 2289KB
+selfie-renata-hale-d47-1-i1 · done · t1 · mirror thin handset crystal earrings · 2165KB
+selfie-renata-hale-d47-7-i1 · done · t1 · F-SELFIE stroll grey-blue · 1971KB
+selfie-rhaeza-d47-1-i1-try1 · kept · t1 · 2908KB
+selfie-rhaeza-d47-1-i1 · done · t2 · mirror thin handset gold marks · 2962KB
+selfie-saffi-orrin-d47-1-i1 · done · t1 · mirror thin handset human ears · 2314KB
+selfie-skarra-d47-1-i1 · done · t1 · mirror amber-gold slit eyes · 2366KB
+selfie-skarra-d47-3-i1 · done · t1 · lounge amber-gold slit eyes · 2322KB
+selfie-skarra-d47-4-i1 · done · t1 · pretty amber-gold slit eyes · 3049KB
+selfie-thessaly-saltgrave-d47-3-i1 · done · t1 · lounge plain mug star-gold · 2291KB
+selfie-thessaly-saltgrave-d47-4-i1 · done · t1 · pretty star-gold eyes · 2544KB
+selfie-tzirra-d47-1-i1 · done · t1 · mirror thin handset · 2249KB
+selfie-tzirra-d47-2-i1 · done · t1 · work plain no patches · 2144KB
+selfie-vexa-d47-1-i1 · done · t1 · mirror thin handset cotton · 1757KB
+selfie-vexa-d47-2-i1-try1 · kept · t1 · 1950KB
+selfie-vexa-d47-2-i1 · done · t2 · work plain no crest patch · 2110KB
+selfie-vyrrakh-d47-1-i1 · done · t1 · mirror crown ash-grey · 2091KB
+selfie-vyrrakh-d47-5-i1 · done · t1 · snack crown scales · 2714KB
+selfie-vyrrakh-d47-6-i1 · done · t1 · reading crown ash-grey · 2125KB
+selfie-ysolde-d47-1-i1 · done · t1 · mirror thin handset monocle · 2070KB
+selfie-ysolde-d47-3-i1 · done · t1 · lounge plain mug no crest · 1989KB
+selfie-zarya-vell-d47-1-i1 · done · t1 · mirror right jade chitin · 2505KB
+selfie-zarya-vell-d47-4-i1-try1 · kept · t1 · 2788KB
+selfie-zarya-vell-d47-4-i1 · done · t1 · pretty jade chitin one arm · 2788KB
+selfie-zarya-vell-d47-4-i1-try2 · kept · t2 · lost chitin · 2672KB
+# STOPPED after 51j complete. Next: 51k.
