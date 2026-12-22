@@ -9,3 +9,14 @@ cg-mara-ilsen-date-shed · done · t1 · 2357KB
 cg-mara-ilsen-hand-roof · done · t1 · faces toward each other · 2552KB
 cg-mara-ilsen-kiss-gantry · done · t1 · 2729KB
 cg-mara-ilsen-sick-night · done · t1 · 2157KB
+cg-lyra-voss-faster · done · t1 · earth-map note · 2662KB
+cg-lyra-voss-g4-v2 · done · t1 · 2711KB
+cg-lyra-voss-date-inspection · done · t1 · 2542KB
+cg-lyra-voss-hand-blackout · done · t1 · 2034KB
+cg-lyra-voss-sickbed-try1 · kept · t1 · lettering · 2237KB
+cg-lyra-voss-sickbed · done · t2 · cleaner screens · 1964KB
+cg-lyra-voss-kiss · done · t1 · 2023KB
+cg-story-concord-pip-on-screen · done · t1 · 2680KB
+cg-story-concord-delivery-dock-try1 · kept · t1 · ORION lettering · 2768KB
+cg-story-concord-delivery-dock · done · t2 · no lettering · 2401KB
+cg-story-concord-sisters · done · t1 · 2188KB
