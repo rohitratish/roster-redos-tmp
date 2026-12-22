@@ -97,3 +97,31 @@ extra-renata-hale-d51-1 · blocked · t1 · moderated oversized shirt bed
 extra-renata-hale-d51-2 · done · t1 · knit top bar · 2509KB
 extra-sera-valk-d51-1 · done · t1 · backless gown balustrade · 2372KB
 extra-sera-valk-d51-2 · blocked · t1 · moderated swimsuit
+
+selfie-amaru-delan-d47-6-i1 · done · t1 · reading market human ears · 2731KB
+selfie-arraneth-d47-1-i1-try1 · kept · t1 · both arms prosthetic · 2341KB
+selfie-arraneth-d47-1-i1 · done · t2 · one prosthetic F-MIRROR F-PLAIN · 2315KB
+selfie-arraneth-d47-6-i1 · done · t1 · reading one prosthetic · 2607KB
+selfie-arraneth-d47-8-i1 · done · t1 · lantern one prosthetic · 2531KB
+selfie-asphae-d47-1-i1-try1 · kept · t1 · camera-bump phone · 2875KB
+selfie-asphae-d47-1-i1 · done · t2 · plain handset lamia tail · 2775KB
+selfie-asphae-d47-5-i1 · done · t1 · snack lamia tail · 3094KB
+selfie-bijou-d47-1-i1 · done · t1 · mirror plain handset · 2368KB
+selfie-cassia-sorrel-d47-1-i1-try1 · kept · t1 · both hands on handset · 2516KB
+selfie-cassia-sorrel-d47-1-i1 · done · t2 · one hand monocle · 2567KB
+selfie-cassia-sorrel-d47-3-i1 · done · t1 · plain mug monocle · 2510KB
+selfie-cassia-sorrel-d47-7-i1 · done · t1 · stroll monocle · 2761KB
+selfie-corvaine-d47-3-i1 · done · t1 · plain mug white eyes · 2291KB
+selfie-dessa-marrow-d47-7-i1 · done · t1 · stroll human ears · 2716KB
+selfie-elunaise-d47-5-i1 · done · t1 · snack blue eyes · 2352KB
+selfie-elunaise-d47-6-i1 · done · t1 · reading blue eyes · 2060KB
+selfie-elunaise-d47-7-i1 · done · t1 · stroll blue eyes · 2373KB
+selfie-elunaise-d47-8-i1 · done · t1 · lantern blue eyes · 2495KB
+selfie-emi-hoshino-d47-2-i1 · done · t1 · work plain no patch · 2434KB
+selfie-emi-hoshino-d47-5-i1-try1 · kept · t1 · lettering on snack bag · 2563KB
+selfie-emi-hoshino-d47-5-i1 · done · t2 · plain pastry no lettering · 2637KB
+selfie-faenyra-d47-1-i1 · done · t1 · mirror plain handset · 2303KB
+selfie-faenyra-d47-6-i1 · done · t1 · reading plain walls · 2315KB
+selfie-hathra-d47-7-i1 · done · t1 · stroll lavender skin · 2138KB
+selfie-hathra-d47-8-i1 · done · t1 · lantern lavender skin · 2564KB
+selfie-hesska-d47-1-i1 · done · t1 · mirror plain handset · 2588KB
