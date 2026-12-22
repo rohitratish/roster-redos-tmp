@@ -125,3 +125,31 @@ selfie-faenyra-d47-6-i1 · done · t1 · reading plain walls · 2315KB
 selfie-hathra-d47-7-i1 · done · t1 · stroll lavender skin · 2138KB
 selfie-hathra-d47-8-i1 · done · t1 · lantern lavender skin · 2564KB
 selfie-hesska-d47-1-i1 · done · t1 · mirror plain handset · 2588KB
+selfie-hesska-d47-2-i1 · done · t1 · work plain no patches · 3030KB
+selfie-ilvaraine-d47-1-i1 · done · t1 · mirror gold eyes plain handset · 1609KB
+selfie-ilvaraine-d47-2-i1 · done · t1 · work gold eyes · 2517KB
+selfie-ilvaraine-d47-3-i1 · done · t1 · lounge gold eyes plain mug · 2204KB
+selfie-ilvaraine-d47-4-i1 · done · t1 · pretty gold eyes laughing · 2651KB
+selfie-imogen-vance-d47-2-i1-try1 · kept · t1 · lettering Concord sign · 1998KB
+selfie-imogen-vance-d47-2-i1 · done · t2 · F-PLAIN blank bulkheads · 1823KB
+selfie-imogen-vance-d47-3-i1 · done · t1 · plain mug no logo · 1568KB
+selfie-imogen-vance-d47-7-i1 · done · t1 · solo stroll F-SELFIE · 1821KB
+selfie-isaline-d47-1-i1 · done · t1 · mirror plain thin handset · 1653KB
+selfie-ishkaya-d47-1-i1-try1 · kept · t1 · receiver not thin handset · 2741KB
+selfie-ishkaya-d47-1-i1 · done · t2 · one handset flame crest · 2486KB
+selfie-jinx-varrow-d47-1-i1 · done · t1 · mirror plain handset · 1820KB
+selfie-kaelith-d47-1-i1 · done · t1 · root-spine crest kept · 3233KB
+selfie-kana-d47-1-i1 · done · t1 · mirror bun stylus jade · 2126KB
+selfie-kestrel-varrow-d47-1-i1-try1 · kept · t1 · two handsets · 2467KB
+selfie-kestrel-varrow-d47-1-i1 · done · t2 · one handset red eyepatch · 2276KB
+selfie-kestrel-varrow-d47-2-i1 · done · t1 · work red eyepatch glow · 2700KB
+selfie-maelis-d47-3-i1 · done · t1 · plain mug no crest · 2025KB
+selfie-mara-ilsen-d47-1-i1-try1 · kept · t1 · camera-bump phone · 2206KB
+selfie-mara-ilsen-d47-1-i1 · done · t2 · plain thin handset · 2134KB
+selfie-mercy-varrow-d47-1-i1 · done · t1 · mirror plain handset · 2348KB
+selfie-mercy-varrow-d47-3-i1 · done · t1 · plain mug no sigil · 2317KB
+selfie-moth-d47-1-i1 · done · t1 · feathery moth plumes mirror · 1970KB
+selfie-moth-d47-2-i1 · done · t1 · feathery plumes work · 2710KB
+selfie-moth-d47-3-i1 · done · t1 · feathery plumes lounge · 2013KB
+selfie-moth-d47-4-i1 · done · t1 · feathery plumes pretty · 2475KB
+# STOPPED after 51h (selfie redos 24-46). Next: 51i.
