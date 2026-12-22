@@ -239,3 +239,30 @@ selfie-sylvaine-d48-3-i1 · done · t1 · F-MUG · 2374KB
 selfie-thalwen-d48-3-i1 · done · t1 · F-MUG modest cardigan · 2074KB
 selfie-thriss-d48-3-i1 · done · t1 · F-MUG · 2419KB
 # 51k complete. Next: 51l.
+
+# 51l selfie redos 116-137
+selfie-tzirra-d48-1-i1 · done · t1 · F-ARMS one orb two arms · 2824KB
+selfie-velisse-d48-3-i1 · done · t1 · F-MUG one hand mug · 2331KB
+selfie-vyrrakh-d48-3-i1 · done · t1 · F-MUG crown ash-grey no elf ears · 2536KB
+selfie-yssa-d48-3-i1 · done · t1 · F-MUG leaf marks on skin · 2998KB
+selfie-zuhra-benn-d48-3-i1 · done · t1 · F-MUG bronze scar braids · 2646KB
+selfie-briony-kade-d49-4-i1-try1 · kept · t1 · lettering patches flags · 2539KB
+selfie-briony-kade-d49-4-i1 · done · t2 · F-PLAIN plain jacket · 2549KB
+selfie-caspenia-d49-3-i1 · done · t1 · crystals on skin plain towel · 2237KB
+selfie-emi-hoshino-d49-1-i1 · done · t1 · F-PLAIN festival no chevron · 2740KB
+selfie-emi-hoshino-d49-4-i1-try1 · kept · t1 · sleeve patch · 2426KB
+selfie-emi-hoshino-d49-4-i1 · done · t2 · F-PLAIN plain jacket · 2541KB
+selfie-imogen-vance-d49-4-i1 · done · t1 · F-PLAIN no veins no badge · 2246KB
+selfie-lyra-voss-d49-1-i1 · done · t1 · F-PLAIN festival no star badges · 2473KB
+selfie-lyra-voss-d49-4-i1 · done · t1 · F-PLAIN travel no star badge · 2008KB
+selfie-mara-ilsen-d49-1-i1 · done · t1 · F-PLAIN festival plain jacket · 2455KB
+selfie-mara-ilsen-d49-4-i1 · done · t1 · F-PLAIN travel plain jacket · 2426KB
+selfie-mara-ilsen-d49-5-i1 · done · t1 · F-PLAIN blank jumper · 1917KB
+selfie-mara-ilsen-d49-6-i1 · done · t1 · F-PLAIN plain jacket no hazard · 2140KB
+selfie-nyx-arden-d49-1-i1 · done · t1 · F-PLAIN festival no sleeve patch · 2522KB
+selfie-philippa-crane-d49-4-i1 · done · t1 · F-PLAIN travel plain jacket · 2220KB
+selfie-renata-hale-d49-4-i1 · done · t1 · F-PLAIN travel crystal earrings · 2258KB
+selfie-sera-valk-d49-1-i1 · done · t1 · F-PLAIN festival platinum bob · 2535KB
+selfie-sylvaine-d49-4-i1 · done · t1 · F-PLAIN travel Aurelai · 2446KB
+selfie-velisse-d49-4-i1 · done · t1 · F-PLAIN travel plain coat · 2162KB
+# 51l complete. Day 51 finished.
