@@ -20,3 +20,14 @@ cg-story-concord-pip-on-screen · done · t1 · 2680KB
 cg-story-concord-delivery-dock-try1 · kept · t1 · ORION lettering · 2768KB
 cg-story-concord-delivery-dock · done · t2 · no lettering · 2401KB
 cg-story-concord-sisters · done · t1 · 2188KB
+cg-briony-kade-close-v2 · done · t1 · 2256KB
+cg-briony-kade-lover-v2-try1 · kept · t1 · CONCORD lettering · 2734KB
+cg-briony-kade-lover-v2 · done · t2 · no lettering · 2390KB
+cg-briony-kade-chart-table · done · t1 · 2650KB
+cg-briony-kade-date-bridge · done · t1 · 2756KB
+cg-briony-kade-hand-dunes · done · t1 · 1759KB
+cg-briony-kade-kiss-lane · done · t1 · 2325KB
+cg-philippa-crane-briefing · done · t1 · 1922KB
+cg-philippa-crane-date-supper · done · t1 · 2270KB
+cg-philippa-crane-hand-archive · done · t1 · 1969KB
+cg-philippa-crane-kiss · done · t1 · 2527KB
