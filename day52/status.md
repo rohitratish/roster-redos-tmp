@@ -13,3 +13,16 @@ rig-gas-harvester-a · done · t1 · three of four harvesters intake pipes · 13
 rig-gas-harvester-b · done · t1 · scoop refinery barge cargo lifter · 1568KB
 prop-gas-sky · done · t1 · sky scatter clouds lumen ferrite spores · 1156KB
 # 52i complete. Next: 52b.
+
+# 52b Concord home-region backdrops
+bd-concord-home-01 · done · t1 · coastal river valley sharper · 4071KB
+bd-concord-home-02 · done · t1 · highland lake plateau · 4287KB
+bd-concord-home-03-try1 · kept · t1 · had built cylinder · 4120KB
+bd-concord-home-03 · done · t2 · delta sea cliffs helion vents no building · 3949KB
+bd-concord-home-04 · done · t1 · rolling hills streams · 4003KB
+bd-concord-home-05 · done · t1 · forested gorge · 4104KB
+bd-concord-home-06 · done · t1 · crater lake lumen ring · 3644KB
+bd-concord-home-07 · done · t1 · bay of headlands reefs · 4116KB
+bd-concord-home-08 · done · t1 · mountain foot alpine helion · 4488KB
+bd-concord-home-09 · done · t1 · wide zoomed-out region · 4264KB
+# 52b complete. Next: 52h.
