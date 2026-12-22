@@ -27,3 +27,20 @@ slide-c-sickness · done · t1 · 1220KB
 slide-c-shard-cure · done · t1 · 1558KB
 slide-c-rift-stirs · done · t1 · 2196KB
 slide-c-long-shot-relic · done · t1 · 2136KB
+cg-story-concord-pip-raid · done · t1 · 2949KB
+cg-story-concord-pip-raid-wide · done · t1 · 2150KB
+cg-story-concord-pip-on-screen-v2 · done · t1 · 2442KB
+cg-story-concord-pip-on-screen-v3 · done · t1 · 2902KB
+cg-story-concord-pip-on-screen-v4 · done · t1 · 2557KB
+cg-story-concord-shed-buoy · done · t1 · 2487KB
+cg-story-concord-pendant · done · t1 · 2244KB
+cg-story-concord-pip-cornered · done · t1 · 2173KB
+cg-story-concord-pip-brig · done · t1 · 2254KB
+cg-story-concord-pip-briony · done · t1 · 2482KB
+cg-story-concord-kana-defeat · done · t1 · 2195KB
+cg-story-concord-first-letter · done · t1 · 2029KB
+cg-story-concord-watched · done · t1 · 1826KB
+cg-story-concord-first-blood · done · t1 · 1987KB
+cg-story-concord-promotion · done · t1 · 1493KB
+cg-story-concord-first-dose-try1 · kept · t1 · ORION lettering on scrubs · 1839KB
+cg-story-concord-first-dose · done · t2 · plain scrubs · 1850KB
