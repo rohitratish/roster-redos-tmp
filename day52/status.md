@@ -26,3 +26,19 @@ bd-concord-home-07 · done · t1 · bay of headlands reefs · 4116KB
 bd-concord-home-08 · done · t1 · mountain foot alpine helion · 4488KB
 bd-concord-home-09 · done · t1 · wide zoomed-out region · 4264KB
 # 52b complete. Next: 52h.
+
+# 52h gas giants: cloud sea textures and sky platforms
+tex-gas-amber-cloud-deck · done · t1 · amber cloud deck seamless · 3435KB
+tex-gas-amber-storm-bands · done · t1 · amber diagonal storm bands · 4162KB
+tex-gas-amber-deep-haze · done · t1 · amber deep golden haze · 2252KB
+tex-gas-teal-cloud-deck · done · t1 · teal cloud deck · 3579KB
+tex-gas-teal-storm-bands · done · t1 · teal storm bands · 3568KB
+tex-gas-teal-lightning · done · t1 · teal internal lightning glows · 2245KB
+tex-gas-violet-cloud-deck · done · t1 · violet pearl rose deck · 3369KB
+tex-gas-violet-storm-bands · done · t1 · violet magenta-core bands · 3427KB
+plat-sky-pads · done · t1 · six empty sky pads buoyancy · 1446KB
+plat-sky-modules · done · t1 · eight modular deck pieces · 1989KB
+plat-sky-links · done · t1 · eight links bridges fittings · 1376KB
+plat-sky-undersides · done · t1 · six undersides stabilisers · 1451KB
+# 52h complete.
+# STOPPED: short run 52i → 52b → 52h all done.
