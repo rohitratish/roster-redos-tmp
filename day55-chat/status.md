@@ -34,3 +34,8 @@ extra-ilvaraine-d55-2-i2 · blocked · moderated content policy
 extra-ishkaya-d55-1-i2 · done · t1 · first rain charcoal slip disbelief
 extra-ishkaya-d55-2-i2 · done · t1 · night bazaar fire dragon wink
 extra-naithera-d55-1-i2 · done · t1 · flooded cave swimming wonder
+extra-naithera-d55-2-i2 · done · t1 · shoe shop high heels baffled
+extra-ysolde-d55-1-i2 · done · t1 · telescope barrel dreamy
+extra-ysolde-d55-2-i2 · done · t1 · experiment worked grinning maniac
+extra-ysolde-d55-3-i2 · done · t1 · weightless library floating absorbed
+extra-moth-d55-1-i2 · done · t1 · rooftops sprint whooping
