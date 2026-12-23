@@ -36,3 +36,5 @@ cg-briony-kade-kiss-lane-v3 · done · try1 · standing kiss star chart
 cg-philippa-crane-kiss-v3 · done · try1 · doorway almost-kiss lipstick
 cg-sera-valk-empty-ballroom · done · try1 · empty ballroom waltz barefoot
 cg-renata-hale-war-game · done · try1 · first loss shock apple
+cg-philippa-crane-looked-after · done · try1 · asleep ledgers jacket
+cg-lyra-voss-council-vote · done · try1 · relief laugh coffee cups
