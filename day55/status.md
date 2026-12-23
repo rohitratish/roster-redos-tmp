@@ -42,3 +42,5 @@ cg-emi-hoshino-real-mission · done · try1 · fighter bridge focused
 cg-calla-wren-shuttle · blocked · try1 · content moderated
 cg-sera-valk-sparring · done · try1 · pin on mat look between
 # last stretch complete: 55f 4/4 + 55e list 6 done 1 blocked (shuttle)
+cg-briony-kade-kiss-lane-v4 · done · try1 · removed third hand
+cg-philippa-crane-kiss-v4 · done · try1 · clean lips no wound red
