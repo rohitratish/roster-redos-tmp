@@ -46,3 +46,5 @@ cg-briony-kade-kiss-lane-v4 · done · try1 · removed third hand
 cg-philippa-crane-kiss-v4 · done · try1 · clean lips no wound red
 cg-sera-valk-empty-ballroom-v2 · done · try1 · two hands only
 cg-calla-wren-hand-landing-v4 · done · try1 · premium landing leg
+cg-pallas-hand-moria-v4 · done · try1 · three hands clasp
+cg-story-concord-fleet-council-v4 · done · try1 · spiral galaxy disc
