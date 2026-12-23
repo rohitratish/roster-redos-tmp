@@ -8,3 +8,8 @@ extra-philippa-crane-d55-4-i2 · done · t1 · hover-car wing playsuit wink grea
 extra-philippa-crane-d55-5-i2 · done · t1 · beach crab on toe scream
 extra-philippa-crane-d55-6-i2 · done · t1 · pink bed corset stamping APPROVED
 extra-jinx-varrow-d55-1-i2 · done · t1 · riding rocket howling laughter
+extra-jinx-varrow-d55-2-i2 · done · t1 · piano heist emerald gown innocence
+extra-jinx-varrow-d55-3-i2 · done · t1 · under bomb workshop tongue out
+extra-sera-valk-d55-4-i2 · done · t1 · command throne lace bodysuit hungry stare
+extra-sera-valk-d55-5-i2 · done · t1 · war-room tango crimson dress
+extra-sera-valk-d55-6-i2 · done · t1 · bowsprit net white bikini sleepy bliss
