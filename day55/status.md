@@ -32,3 +32,5 @@ cg-mara-ilsen-crane-supper · done · try1 · crane supper sunset
 # Remaining: full 55c (13), full 55d (15), 55e seven of eight (mara done)
 cg-story-concord-pip-on-screen-v6 · done · try1 · bridge screen fist
 cg-qwen-trouth-hand-contract-v3 · done · try1 · torn contract hands
+cg-briony-kade-kiss-lane-v3 · done · try1 · standing kiss star chart
+cg-philippa-crane-kiss-v3 · done · try1 · doorway almost-kiss lipstick
