@@ -24,3 +24,8 @@ extra-renata-hale-d55-2-i2 · done · t1 · opera box gold gown bored contempt
 extra-renata-hale-d55-3-i2 · done · t1 · fencing hall foil under chin
 extra-philippa-crane-d55-1-i2 · done · t1 · swing night mid-air shrieking
 extra-philippa-crane-d55-2-i2 · done · t1 · convoy watch plotting table
+extra-neriss-d55-1-i2 · done · t1 · upside down chandelier glee
+extra-neriss-d55-2-i2 · done · t1 · poison tasting marble bar frown
+extra-neriss-d55-3-i2 · done · t1 · giant brush painting serene fury
+extra-isaline-d55-1-i2 · done · t1 · scaffolding ceiling paint tongue out
+extra-isaline-d55-2-i2 · done · t1 · flower swing top of arc scream
