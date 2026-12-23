@@ -29,3 +29,8 @@ extra-neriss-d55-2-i2 · done · t1 · poison tasting marble bar frown
 extra-neriss-d55-3-i2 · done · t1 · giant brush painting serene fury
 extra-isaline-d55-1-i2 · done · t1 · scaffolding ceiling paint tongue out
 extra-isaline-d55-2-i2 · done · t1 · flower swing top of arc scream
+extra-ilvaraine-d55-1-i2 · done · t1 · throne sideways cherry stone boredom
+extra-ilvaraine-d55-2-i2 · blocked · moderated content policy
+extra-ishkaya-d55-1-i2 · done · t1 · first rain charcoal slip disbelief
+extra-ishkaya-d55-2-i2 · done · t1 · night bazaar fire dragon wink
+extra-naithera-d55-1-i2 · done · t1 · flooded cave swimming wonder
