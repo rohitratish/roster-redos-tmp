@@ -19,3 +19,8 @@ extra-renata-hale-d55-6-i2 · done · t1 · strip poker fur rug midnight-blue se
 extra-sera-valk-d55-1-i2 · done · t1 · frozen fountain skating bliss
 extra-sera-valk-d55-2-i2 · done · t1 · admiral's bath copper tub not sorry
 extra-sera-valk-d55-3-i2 · done · t1 · cards night crate roaring laugh
+extra-renata-hale-d55-1-i2 · done · t1 · falconer cliff gale fierce joy
+extra-renata-hale-d55-2-i2 · done · t1 · opera box gold gown bored contempt
+extra-renata-hale-d55-3-i2 · done · t1 · fencing hall foil under chin
+extra-philippa-crane-d55-1-i2 · done · t1 · swing night mid-air shrieking
+extra-philippa-crane-d55-2-i2 · done · t1 · convoy watch plotting table
