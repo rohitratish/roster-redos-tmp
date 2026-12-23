@@ -38,3 +38,7 @@ cg-sera-valk-empty-ballroom · done · try1 · empty ballroom waltz barefoot
 cg-renata-hale-war-game · done · try1 · first loss shock apple
 cg-philippa-crane-looked-after · done · try1 · asleep ledgers jacket
 cg-lyra-voss-council-vote · done · try1 · relief laugh coffee cups
+cg-emi-hoshino-real-mission · done · try1 · fighter bridge focused
+cg-calla-wren-shuttle · blocked · try1 · content moderated
+cg-sera-valk-sparring · done · try1 · pin on mat look between
+# last stretch complete: 55f 4/4 + 55e list 6 done 1 blocked (shuttle)
