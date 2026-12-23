@@ -50,3 +50,6 @@ cg-pallas-hand-moria-v4 · done · try1 · three hands clasp
 cg-story-concord-fleet-council-v4 · done · try1 · spiral galaxy disc
 cg-nyx-arden-hand-archive-v4 · done · try1 · round lantern soft cone
 slide-c-gate-lights-v4 · done · try1 · five separate freighters
+cg-story-concord-jet-duel-v4 · done · try1 · spearhead starships pink blue
+extra-ishkaya-d54-1-v3 · done · try1 · side pipe heart far end
+# 55h complete: all 10 repairs one try each
