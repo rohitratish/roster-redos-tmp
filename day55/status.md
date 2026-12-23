@@ -30,3 +30,5 @@ cg-mara-ilsen-crane-supper · done · try1 · crane supper sunset
 # Progress note
 # 55a complete (13) + 55b complete (14) + jet-duel try1 + mara 55e = 29 files on disk
 # Remaining: full 55c (13), full 55d (15), 55e seven of eight (mara done)
+cg-story-concord-pip-on-screen-v6 · done · try1 · bridge screen fist
+cg-qwen-trouth-hand-contract-v3 · done · try1 · torn contract hands
