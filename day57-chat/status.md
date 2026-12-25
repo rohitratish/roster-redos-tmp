@@ -11,3 +11,5 @@ extra-renata-hale-d57-4-i2 · done · t1 · fitting pedestal scarlet gown bored
 extra-sera-valk-d57-1-i2 · done · t1 · floating observation dome wonder
 extra-sera-valk-d57-2-i2 · done · t1 · walk-in fridge relief
 extra-sera-valk-d57-3-i2 · done · t1 · karaoke bar high note
+extra-sera-valk-d57-4-i2 · done · t1 · hot spring snowball gleeful
+extra-neriss-d57-1-i2 · blocked · moderated content policy
