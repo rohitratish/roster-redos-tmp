@@ -5,3 +5,5 @@ extra-emi-hoshino-d58-2-i2 · blocked · moderated content policy
 extra-renata-hale-d58-3-i2 · done · t1 · parade armour block unimpressed
 extra-emi-hoshino-d58-3-i2 · done · t1 · wing of ship too hot to fly
 extra-renata-hale-d58-4-i2 · done · t1 · alarm four-poster pistol
+extra-emi-hoshino-d58-4-i2 · done · t1 · fan dance ostrich fans wink
+cg-qwen-trouth-hand-contract-v4-i2 · blocked · moderated content policy
