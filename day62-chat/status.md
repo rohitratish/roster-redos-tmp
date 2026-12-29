@@ -10,3 +10,6 @@ extra-renata-hale-c62-2-i2 · done · t1 · vineyard sundress
 extra-renata-hale-c62-3-i2 · done · t1 · card game burgundy suit
 extra-kana-c62-1-i2 · done · t1 · lantern street qipao
 extra-kana-c62-2-i2 · done · t1 · calligrapher hanfu
+extra-kana-c62-3-i2 · done · t1 · teahouse rain silk dress
+extra-noor-c62-1-i2 · done · t1 · perfumer violet gown
+extra-noor-c62-2-i2 · done · t1 · desert evening abaya
