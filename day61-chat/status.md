@@ -8,3 +8,6 @@ extra-elunaise-c61-1-i2 · done · t1 · skating aurora high slit
 extra-elunaise-c61-2-i2 · done · t1 · ice harp one shoulder bare
 extra-elunaise-c61-3-i2 · done · t1 · snowball coat open
 extra-ondrae-c61-1-i2 · done · t1 · glassblower apron low-cut
+extra-ondrae-c61-2-i2 · done · t1 · lantern festival low-cut gown
+extra-ondrae-c61-3-i2 · done · t1 · dancing lesson high slit
+extra-neriss-c61-1-i2 · done · t1 · night market cropped jacket
