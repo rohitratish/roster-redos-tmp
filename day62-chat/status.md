@@ -13,3 +13,6 @@ extra-kana-c62-2-i2 · done · t1 · calligrapher hanfu
 extra-kana-c62-3-i2 · done · t1 · teahouse rain silk dress
 extra-noor-c62-1-i2 · done · t1 · perfumer violet gown
 extra-noor-c62-2-i2 · done · t1 · desert evening abaya
+extra-noor-c62-3-i2 · done · t1 · starlit garden plum gown
+extra-ysolde-c62-1-i2 · done · t1 · librarian ladder waistcoat
+extra-ysolde-c62-2-i2 · done · t1 · clockwork ball silver gown
