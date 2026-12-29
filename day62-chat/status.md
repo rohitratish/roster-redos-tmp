@@ -7,3 +7,6 @@ extra-sera-valk-c62-2-i2 · done · t1 · gala pillar canapes
 extra-sera-valk-c62-3-i2 · done · t1 · hangar wing noodles
 extra-renata-hale-c62-1-i2 · done · t1 · opera box emerald gown
 extra-renata-hale-c62-2-i2 · done · t1 · vineyard sundress
+extra-renata-hale-c62-3-i2 · done · t1 · card game burgundy suit
+extra-kana-c62-1-i2 · done · t1 · lantern street qipao
+extra-kana-c62-2-i2 · done · t1 · calligrapher hanfu
