@@ -11,3 +11,6 @@ extra-ondrae-c61-1-i2 · done · t1 · glassblower apron low-cut
 extra-ondrae-c61-2-i2 · done · t1 · lantern festival low-cut gown
 extra-ondrae-c61-3-i2 · done · t1 · dancing lesson high slit
 extra-neriss-c61-1-i2 · done · t1 · night market cropped jacket
+extra-neriss-c61-2-i2 · done · t1 · masquerade low-cut gown
+extra-neriss-c61-3-i2 · done · t1 · rooftop coat open slip
+extra-isaline-c61-1-i2 · done · t1 · mechanic overalls tank
